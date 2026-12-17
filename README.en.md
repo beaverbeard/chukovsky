@@ -125,4 +125,4 @@ Photo: L. Bergoltsev / Moscow Main Archive · [source and terms](assets/people/C
 
 Check the tools available in your app when setting up. The English page translates the documentation.
 
-[SKILL.md](https://github.com/beaverbeard/chukovsky/blob/b71639152a9482f8c6c0e9718f9db17d933d95a7/.claude/skills/chukovsky/SKILL.md) · [MIT](https://github.com/beaverbeard/chukovsky/blob/b71639152a9482f8c6c0e9718f9db17d933d95a7/LICENSE)
+[SKILL.md](.claude/skills/chukovsky/SKILL.md) · [MIT](https://github.com/beaverbeard/chukovsky/blob/b71639152a9482f8c6c0e9718f9db17d933d95a7/LICENSE)

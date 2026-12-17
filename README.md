@@ -125,4 +125,4 @@ https://github.com/beaverbeard/redkollegiya
 
 При подключении проверьте доступные инструменты выбранного приложения. Английская страница содержит перевод документации.
 
-[SKILL.md](https://github.com/beaverbeard/chukovsky/blob/b71639152a9482f8c6c0e9718f9db17d933d95a7/.claude/skills/chukovsky/SKILL.md) · [MIT](https://github.com/beaverbeard/chukovsky/blob/b71639152a9482f8c6c0e9718f9db17d933d95a7/LICENSE)
+[SKILL.md](.claude/skills/chukovsky/SKILL.md) · [MIT](https://github.com/beaverbeard/chukovsky/blob/b71639152a9482f8c6c0e9718f9db17d933d95a7/LICENSE)
