@@ -1,7 +1,7 @@
 {
   "name": "chukovsky",
   "displayName": "Чуковский",
-  "version": "1.0.7",
+  "version": "1.1.0",
   "description": "Для русского языка · For Russian. Редактирует тексты. Выстраивает мысль, исправляет провалы в логике и убирает канцелярит. / Edits texts by improving structure, fixing gaps in logic and removing bureaucratic wording.",
   "author": {
     "name": "Rodion Scryabin (beaverbeard)",
